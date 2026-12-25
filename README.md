@@ -6,11 +6,10 @@ It changes the configuration of a tiling window manager desktop based on whether
 you are at the desk. It reads the signal strength of the Bluetooth link to your
 phone. The phone needs no app.
 
-**Status:** early. The Bluetooth measurement works on real hardware, with one
-phone and one adapter. The commands below are written and tested with recordings
-of that hardware, but none of them has run on a real desktop yet. `run` has not
-been tried on a laptop, and a phone that was never paired with the computer has not
-been tried either.
+**Status:** early. `server` and `client` run on my own machines with one phone and
+one Bluetooth adapter, and they follow me leaving the desk and coming back. `run`
+and `measure` are only tested with a simulated adapter, not yet on a laptop. A
+phone that was never paired with the computer is also untested.
 
 ## Use case
 
