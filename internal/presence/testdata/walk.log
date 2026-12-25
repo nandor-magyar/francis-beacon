@@ -1,0 +1,400 @@
+2026/12/25 14:07:55 INFO adapter powered=false bredr=true
+2026/12/25 14:07:55 INFO cleared the kernel's link keys
+2026/12/25 14:07:55 INFO adapter powered on
+2026/12/25 14:07:56 INFO link up page_took=948ms
+2026/12/25 14:07:56 INFO kernel: connected is_phone=true
+2026/12/25 14:07:56 INFO reading echo=true rtt=10ms link_age=0s rssi=-7 tx_power=6 score=13
+2026/12/25 14:07:58 INFO reading echo=true rtt=46ms link_age=2s rssi=-10 tx_power=2 score=12
+2026/12/25 14:08:01 INFO reading echo=true rtt=234ms link_age=4s rssi=-10 tx_power=2 score=12
+2026/12/25 14:08:03 INFO reading echo=true rtt=257ms link_age=6s rssi=-6 tx_power=2 score=8
+2026/12/25 14:08:04 INFO reading echo=true rtt=46ms link_age=8s rssi=-13 tx_power=2 score=15
+2026/12/25 14:08:06 INFO reading echo=true rtt=44ms link_age=10s rssi=-13 tx_power=2 score=15
+2026/12/25 14:08:08 INFO reading echo=true rtt=43ms link_age=12s rssi=0 tx_power=-2 score=-2
+2026/12/25 14:08:11 INFO reading echo=true rtt=245ms link_age=14s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:13 INFO reading echo=true rtt=241ms link_age=16s rssi=-2 tx_power=-6 score=-4
+2026/12/25 14:08:15 INFO reading echo=true rtt=240ms link_age=18s rssi=-2 tx_power=-6 score=-4
+2026/12/25 14:08:17 INFO reading echo=true rtt=242ms link_age=20s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:19 INFO reading echo=true rtt=225ms link_age=22s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:21 INFO reading echo=true rtt=243ms link_age=24s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:22 INFO reading echo=true rtt=39ms link_age=26s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:25 INFO reading echo=true rtt=238ms link_age=28s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:27 INFO reading echo=true rtt=263ms link_age=30s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:29 INFO reading echo=true rtt=246ms link_age=32s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:31 INFO reading echo=true rtt=251ms link_age=34s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:33 INFO reading echo=true rtt=244ms link_age=36s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:35 INFO reading echo=true rtt=240ms link_age=38s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:37 INFO reading echo=true rtt=216ms link_age=40s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:39 INFO reading echo=true rtt=242ms link_age=42s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:41 INFO reading echo=true rtt=231ms link_age=44s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:43 INFO reading echo=true rtt=250ms link_age=46s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:45 INFO reading echo=true rtt=246ms link_age=48s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:47 INFO reading echo=true rtt=218ms link_age=50s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:49 INFO reading echo=true rtt=235ms link_age=52s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:51 INFO reading echo=true rtt=253ms link_age=54s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:53 INFO reading echo=true rtt=263ms link_age=56s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:55 INFO reading echo=true rtt=236ms link_age=58s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:08:56 INFO link lost socket_error="connection reset by peer" link_age=1m0s
+2026/12/25 14:08:56 INFO kernel: disconnected is_phone=true reason="closed by the phone"
+2026/12/25 14:09:00 INFO link up page_took=1.094s
+2026/12/25 14:09:00 INFO kernel: connected is_phone=true
+2026/12/25 14:09:00 INFO reading echo=true rtt=13ms link_age=0s rssi=0 tx_power=6 score=6
+2026/12/25 14:09:02 INFO reading echo=true rtt=236ms link_age=2s rssi=0 tx_power=6 score=6
+2026/12/25 14:09:04 INFO reading echo=true rtt=258ms link_age=4s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:06 INFO reading echo=true rtt=237ms link_age=6s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:08 INFO reading echo=true rtt=50ms link_age=8s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:10 INFO reading echo=true rtt=227ms link_age=10s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:12 INFO reading echo=true rtt=36ms link_age=12s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:14 INFO reading echo=true rtt=241ms link_age=14s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:16 INFO reading echo=true rtt=237ms link_age=16s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:18 INFO reading echo=true rtt=236ms link_age=18s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:20 INFO reading echo=true rtt=251ms link_age=20s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:22 INFO reading echo=true rtt=43ms link_age=22s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:24 INFO reading echo=true rtt=223ms link_age=24s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:26 INFO reading echo=true rtt=212ms link_age=26s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:28 INFO reading echo=true rtt=248ms link_age=28s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:30 INFO reading echo=true rtt=267ms link_age=30s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:32 INFO reading echo=true rtt=47ms link_age=32s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:34 INFO reading echo=true rtt=247ms link_age=34s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:36 INFO reading echo=true rtt=249ms link_age=36s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:38 INFO reading echo=true rtt=144ms link_age=38s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:40 INFO reading echo=true rtt=237ms link_age=40s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:42 INFO reading echo=true rtt=263ms link_age=42s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:44 INFO reading echo=true rtt=232ms link_age=44s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:46 INFO reading echo=true rtt=255ms link_age=46s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:48 INFO reading echo=true rtt=247ms link_age=48s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:50 INFO reading echo=true rtt=239ms link_age=50s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:52 INFO reading echo=true rtt=235ms link_age=52s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:54 INFO reading echo=true rtt=230ms link_age=54s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:56 INFO reading echo=true rtt=263ms link_age=56s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:09:58 INFO reading echo=true rtt=246ms link_age=58s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:10:00 INFO link lost socket_error="connection reset by peer" link_age=1m0s
+2026/12/25 14:10:00 INFO kernel: disconnected is_phone=true reason="closed by the phone"
+2026/12/25 14:10:04 INFO link up page_took=1.125s
+2026/12/25 14:10:04 INFO kernel: connected is_phone=true
+2026/12/25 14:10:04 INFO reading echo=true rtt=13ms link_age=0s rssi=0 tx_power=6 score=6
+2026/12/25 14:10:06 INFO reading echo=true rtt=253ms link_age=2s rssi=-1 tx_power=-6 score=-5
+2026/12/25 14:10:08 INFO reading echo=true rtt=242ms link_age=4s rssi=-1 tx_power=-6 score=-5
+2026/12/25 14:10:10 INFO reading echo=true rtt=238ms link_age=6s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:10:12 INFO reading echo=true rtt=37ms link_age=8s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:10:14 INFO reading echo=true rtt=233ms link_age=10s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:10:16 INFO reading echo=true rtt=236ms link_age=12s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:10:18 INFO reading echo=true rtt=265ms link_age=14s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:10:20 INFO reading echo=true rtt=241ms link_age=16s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:10:22 INFO reading echo=true rtt=222ms link_age=18s rssi=-10 tx_power=-6 score=4
+2026/12/25 14:10:24 INFO reading echo=true rtt=32ms link_age=20s rssi=-10 tx_power=-6 score=4
+2026/12/25 14:10:26 INFO reading echo=true rtt=40ms link_age=22s rssi=-32 tx_power=10 score=42
+2026/12/25 14:10:28 INFO reading echo=true rtt=26ms link_age=24s rssi=-38 tx_power=10 score=48
+2026/12/25 14:10:30 INFO reading echo=true rtt=32ms link_age=26s rssi=-38 tx_power=10 score=48
+2026/12/25 14:10:32 INFO reading echo=true rtt=45ms link_age=28s rssi=-40 tx_power=10 score=50
+2026/12/25 14:10:34 INFO reading echo=true rtt=50ms link_age=30s rssi=-40 tx_power=10 score=50
+2026/12/25 14:10:36 INFO reading echo=true rtt=56ms link_age=32s rssi=-42 tx_power=10 score=52
+2026/12/25 14:10:38 INFO reading echo=true rtt=35ms link_age=34s rssi=-40 tx_power=10 score=50
+2026/12/25 14:10:40 INFO reading echo=true rtt=28ms link_age=36s rssi=-38 tx_power=10 score=48
+2026/12/25 14:10:42 INFO reading echo=true rtt=30ms link_age=38s rssi=-38 tx_power=10 score=48
+2026/12/25 14:10:44 INFO reading echo=true rtt=238ms link_age=40s rssi=-43 tx_power=10 score=53
+2026/12/25 14:10:46 INFO reading echo=true rtt=241ms link_age=42s rssi=-41 tx_power=10 score=51
+2026/12/25 14:10:48 INFO reading echo=true rtt=238ms link_age=44s rssi=-38 tx_power=10 score=48
+2026/12/25 14:10:50 INFO reading echo=true rtt=230ms link_age=46s rssi=-38 tx_power=10 score=48
+2026/12/25 14:10:52 INFO reading echo=true rtt=223ms link_age=48s rssi=-33 tx_power=10 score=43
+2026/12/25 14:10:54 INFO reading echo=true rtt=236ms link_age=50s rssi=-35 tx_power=10 score=45
+2026/12/25 14:10:56 INFO reading echo=true rtt=237ms link_age=52s rssi=-36 tx_power=10 score=46
+2026/12/25 14:10:58 INFO reading echo=true rtt=235ms link_age=54s rssi=-34 tx_power=10 score=44
+2026/12/25 14:11:00 INFO reading echo=true rtt=240ms link_age=56s rssi=-36 tx_power=10 score=46
+2026/12/25 14:11:02 INFO reading echo=true rtt=36ms link_age=58s rssi=-35 tx_power=10 score=45
+2026/12/25 14:11:04 INFO link lost socket_error="connection reset by peer" link_age=1m0s
+2026/12/25 14:11:04 INFO kernel: disconnected is_phone=true reason="closed by the phone"
+2026/12/25 14:11:07 INFO link up page_took=1.14s
+2026/12/25 14:11:07 INFO kernel: connected is_phone=true
+2026/12/25 14:11:07 INFO reading echo=true rtt=13ms link_age=0s rssi=-38 tx_power=10 score=48
+2026/12/25 14:11:09 INFO reading echo=true rtt=89ms link_age=2s rssi=-38 tx_power=10 score=48
+2026/12/25 14:11:11 INFO reading echo=true rtt=37ms link_age=4s rssi=-35 tx_power=10 score=45
+2026/12/25 14:11:14 INFO reading echo=true rtt=366ms link_age=6s rssi=-38 tx_power=10 score=48
+2026/12/25 14:11:16 INFO reading echo=true rtt=241ms link_age=8s rssi=-35 tx_power=10 score=45
+2026/12/25 14:11:18 INFO reading echo=true rtt=250ms link_age=10s rssi=-35 tx_power=10 score=45
+2026/12/25 14:11:20 INFO reading echo=true rtt=236ms link_age=12s rssi=-35 tx_power=10 score=45
+2026/12/25 14:11:22 INFO reading echo=true rtt=262ms link_age=14s rssi=-35 tx_power=10 score=45
+2026/12/25 14:11:23 INFO reading echo=true rtt=50ms link_age=16s rssi=-39 tx_power=10 score=49
+2026/12/25 14:11:26 INFO reading echo=true rtt=230ms link_age=18s rssi=-38 tx_power=10 score=48
+2026/12/25 14:11:28 INFO reading echo=true rtt=249ms link_age=20s rssi=-38 tx_power=10 score=48
+2026/12/25 14:11:30 INFO reading echo=true rtt=141ms link_age=22s rssi=-38 tx_power=10 score=48
+2026/12/25 14:11:31 INFO reading echo=true rtt=47ms link_age=24s rssi=-38 tx_power=10 score=48
+2026/12/25 14:11:33 INFO reading echo=true rtt=50ms link_age=26s rssi=-38 tx_power=10 score=48
+2026/12/25 14:11:36 INFO reading echo=true rtt=179ms link_age=28s rssi=-39 tx_power=10 score=49
+2026/12/25 14:11:37 INFO reading echo=true rtt=44ms link_age=30s rssi=-39 tx_power=10 score=49
+2026/12/25 14:11:39 INFO reading echo=true rtt=36ms link_age=32s rssi=-36 tx_power=10 score=46
+2026/12/25 14:11:42 INFO reading echo=true rtt=213ms link_age=34s rssi=-36 tx_power=10 score=46
+2026/12/25 14:11:44 INFO reading echo=true rtt=246ms link_age=36s rssi=-34 tx_power=10 score=44
+2026/12/25 14:11:46 INFO reading echo=true rtt=206ms link_age=38s rssi=-34 tx_power=10 score=44
+2026/12/25 14:11:48 INFO reading echo=true rtt=261ms link_age=40s rssi=-34 tx_power=10 score=44
+2026/12/25 14:11:50 INFO reading echo=true rtt=237ms link_age=42s rssi=-36 tx_power=10 score=46
+2026/12/25 14:11:52 INFO reading echo=true rtt=249ms link_age=44s rssi=-37 tx_power=10 score=47
+2026/12/25 14:11:54 INFO reading echo=true rtt=245ms link_age=46s rssi=-37 tx_power=10 score=47
+2026/12/25 14:11:56 INFO reading echo=true rtt=237ms link_age=48s rssi=-37 tx_power=10 score=47
+2026/12/25 14:11:57 INFO reading echo=true rtt=46ms link_age=50s rssi=-37 tx_power=10 score=47
+2026/12/25 14:12:00 INFO reading echo=true rtt=252ms link_age=52s rssi=-36 tx_power=10 score=46
+2026/12/25 14:12:01 INFO reading echo=true rtt=34ms link_age=54s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:04 INFO reading echo=true rtt=260ms link_age=56s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:06 INFO reading echo=true rtt=223ms link_age=58s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:07 INFO link lost socket_error="connection reset by peer" link_age=1m0s
+2026/12/25 14:12:07 INFO kernel: disconnected is_phone=true reason="closed by the phone"
+2026/12/25 14:12:13 INFO link up page_took=3.076s
+2026/12/25 14:12:13 INFO kernel: connected is_phone=true
+2026/12/25 14:12:13 INFO reading echo=true rtt=17ms link_age=0s rssi=-38 tx_power=10 score=48
+2026/12/25 14:12:15 INFO reading echo=true rtt=236ms link_age=2s rssi=-37 tx_power=10 score=47
+2026/12/25 14:12:17 INFO reading echo=true rtt=244ms link_age=4s rssi=-37 tx_power=10 score=47
+2026/12/25 14:12:19 INFO reading echo=true rtt=47ms link_age=6s rssi=-37 tx_power=10 score=47
+2026/12/25 14:12:21 INFO reading echo=true rtt=233ms link_age=8s rssi=-36 tx_power=10 score=46
+2026/12/25 14:12:23 INFO reading echo=true rtt=246ms link_age=10s rssi=-36 tx_power=10 score=46
+2026/12/25 14:12:25 INFO reading echo=true rtt=264ms link_age=12s rssi=-36 tx_power=10 score=46
+2026/12/25 14:12:27 INFO reading echo=true rtt=253ms link_age=14s rssi=-36 tx_power=10 score=46
+2026/12/25 14:12:29 INFO reading echo=true rtt=296ms link_age=16s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:31 INFO reading echo=true rtt=248ms link_age=18s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:33 INFO reading echo=true rtt=304ms link_age=20s rssi=-34 tx_power=10 score=44
+2026/12/25 14:12:35 INFO reading echo=true rtt=236ms link_age=22s rssi=-34 tx_power=10 score=44
+2026/12/25 14:12:37 INFO reading echo=true rtt=236ms link_age=24s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:39 INFO reading echo=true rtt=234ms link_age=26s rssi=-38 tx_power=10 score=48
+2026/12/25 14:12:41 INFO reading echo=true rtt=104ms link_age=28s rssi=-34 tx_power=10 score=44
+2026/12/25 14:12:43 INFO reading echo=true rtt=333ms link_age=30s rssi=-34 tx_power=10 score=44
+2026/12/25 14:12:45 INFO reading echo=true rtt=243ms link_age=32s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:47 INFO reading echo=true rtt=223ms link_age=34s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:49 INFO reading echo=true rtt=232ms link_age=36s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:51 INFO reading echo=true rtt=233ms link_age=38s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:53 INFO reading echo=true rtt=262ms link_age=40s rssi=-35 tx_power=10 score=45
+2026/12/25 14:12:55 INFO reading echo=true rtt=259ms link_age=42s rssi=-38 tx_power=10 score=48
+2026/12/25 14:12:57 INFO reading echo=true rtt=225ms link_age=44s rssi=-38 tx_power=10 score=48
+2026/12/25 14:12:59 INFO reading echo=true rtt=243ms link_age=46s rssi=-36 tx_power=10 score=46
+2026/12/25 14:13:01 INFO reading echo=true rtt=243ms link_age=48s rssi=-36 tx_power=10 score=46
+2026/12/25 14:13:03 INFO reading echo=true rtt=233ms link_age=50s rssi=-35 tx_power=10 score=45
+2026/12/25 14:13:05 INFO reading echo=true rtt=289ms link_age=52s rssi=-35 tx_power=10 score=45
+2026/12/25 14:13:07 INFO reading echo=true rtt=45ms link_age=54s rssi=-35 tx_power=10 score=45
+2026/12/25 14:13:09 INFO reading echo=true rtt=47ms link_age=56s rssi=-35 tx_power=10 score=45
+2026/12/25 14:13:11 INFO reading echo=true rtt=32ms link_age=58s rssi=-36 tx_power=10 score=46
+2026/12/25 14:13:13 INFO link lost socket_error="connection reset by peer" link_age=1m0s
+2026/12/25 14:13:13 INFO kernel: disconnected is_phone=true reason="closed by the phone"
+2026/12/25 14:13:18 INFO link up page_took=2.488s
+2026/12/25 14:13:18 INFO kernel: connected is_phone=true
+2026/12/25 14:13:18 INFO reading echo=true rtt=10ms link_age=0s rssi=-34 tx_power=10 score=44
+2026/12/25 14:13:20 INFO reading echo=true rtt=248ms link_age=2s rssi=-34 tx_power=10 score=44
+2026/12/25 14:13:22 INFO reading echo=true rtt=238ms link_age=4s rssi=-34 tx_power=10 score=44
+2026/12/25 14:13:24 INFO reading echo=true rtt=273ms link_age=6s rssi=-34 tx_power=10 score=44
+2026/12/25 14:13:26 INFO reading echo=true rtt=56ms link_age=8s rssi=-35 tx_power=10 score=45
+2026/12/25 14:13:28 INFO reading echo=true rtt=335ms link_age=10s rssi=-38 tx_power=10 score=48
+2026/12/25 14:13:30 INFO reading echo=true rtt=231ms link_age=12s rssi=-36 tx_power=10 score=46
+2026/12/25 14:13:32 INFO reading echo=true rtt=253ms link_age=14s rssi=-36 tx_power=10 score=46
+2026/12/25 14:13:34 INFO reading echo=true rtt=247ms link_age=16s rssi=-37 tx_power=10 score=47
+2026/12/25 14:13:36 INFO reading echo=true rtt=240ms link_age=18s rssi=-39 tx_power=10 score=49
+2026/12/25 14:13:38 INFO reading echo=true rtt=233ms link_age=20s rssi=-39 tx_power=10 score=49
+2026/12/25 14:13:40 INFO reading echo=true rtt=252ms link_age=22s rssi=-37 tx_power=10 score=47
+2026/12/25 14:13:42 INFO reading echo=true rtt=224ms link_age=24s rssi=-35 tx_power=10 score=45
+2026/12/25 14:13:44 INFO reading echo=true rtt=234ms link_age=26s rssi=-37 tx_power=10 score=47
+2026/12/25 14:13:46 INFO reading echo=true rtt=253ms link_age=28s rssi=-40 tx_power=10 score=50
+2026/12/25 14:13:48 INFO reading echo=true rtt=249ms link_age=30s rssi=-40 tx_power=10 score=50
+2026/12/25 14:13:50 INFO reading echo=true rtt=215ms link_age=32s rssi=-38 tx_power=10 score=48
+2026/12/25 14:13:52 INFO reading echo=true rtt=227ms link_age=34s rssi=-38 tx_power=10 score=48
+2026/12/25 14:13:54 INFO reading echo=true rtt=236ms link_age=36s rssi=-38 tx_power=10 score=48
+2026/12/25 14:13:56 INFO reading echo=true rtt=285ms link_age=38s rssi=-39 tx_power=10 score=49
+2026/12/25 14:13:58 INFO reading echo=true rtt=228ms link_age=40s rssi=-39 tx_power=10 score=49
+2026/12/25 14:14:00 INFO reading echo=true rtt=330ms link_age=42s rssi=-42 tx_power=10 score=52
+2026/12/25 14:14:02 INFO reading echo=true rtt=250ms link_age=44s rssi=-38 tx_power=10 score=48
+2026/12/25 14:14:04 INFO reading echo=true rtt=220ms link_age=46s rssi=-38 tx_power=10 score=48
+2026/12/25 14:14:06 INFO reading echo=true rtt=251ms link_age=48s rssi=-43 tx_power=10 score=53
+2026/12/25 14:14:08 INFO reading echo=true rtt=237ms link_age=50s rssi=-42 tx_power=10 score=52
+2026/12/25 14:14:10 INFO reading echo=true rtt=353ms link_age=52s rssi=-42 tx_power=10 score=52
+2026/12/25 14:14:12 INFO reading echo=true rtt=250ms link_age=54s rssi=-39 tx_power=10 score=49
+2026/12/25 14:14:14 INFO reading echo=true rtt=249ms link_age=56s rssi=-38 tx_power=10 score=48
+2026/12/25 14:14:16 INFO reading echo=true rtt=248ms link_age=58s rssi=-38 tx_power=10 score=48
+2026/12/25 14:14:18 INFO link lost socket_error="connection reset by peer" link_age=1m0s
+2026/12/25 14:14:18 INFO kernel: disconnected is_phone=true reason="closed by the phone"
+2026/12/25 14:14:26 INFO link down page_error="page phone: host is down" page_took=5.279s
+2026/12/25 14:14:26 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:14:34 INFO link down page_error="page phone: host is down" page_took=5.249s
+2026/12/25 14:14:34 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:14:41 INFO link down page_error="page phone: host is down" page_took=5.26s
+2026/12/25 14:14:41 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:14:49 INFO link down page_error="page phone: host is down" page_took=5.247s
+2026/12/25 14:14:49 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:14:57 INFO link down page_error="page phone: host is down" page_took=5.244s
+2026/12/25 14:14:57 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:15:05 INFO link down page_error="page phone: host is down" page_took=5.247s
+2026/12/25 14:15:05 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:15:12 INFO link down page_error="page phone: host is down" page_took=5.263s
+2026/12/25 14:15:12 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:15:20 INFO link down page_error="page phone: host is down" page_took=5.25s
+2026/12/25 14:15:20 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:15:28 INFO link down page_error="page phone: host is down" page_took=5.26s
+2026/12/25 14:15:28 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:15:36 INFO link down page_error="page phone: host is down" page_took=5.24s
+2026/12/25 14:15:36 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:15:43 INFO link down page_error="page phone: host is down" page_took=5.243s
+2026/12/25 14:15:43 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:15:51 INFO link down page_error="page phone: host is down" page_took=5.25s
+2026/12/25 14:15:51 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:15:59 INFO link down page_error="page phone: host is down" page_took=5.236s
+2026/12/25 14:15:59 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:16:07 INFO link down page_error="page phone: host is down" page_took=5.239s
+2026/12/25 14:16:07 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:16:14 INFO link down page_error="page phone: host is down" page_took=5.243s
+2026/12/25 14:16:14 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:16:22 INFO link down page_error="page phone: host is down" page_took=5.236s
+2026/12/25 14:16:22 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:16:30 INFO link down page_error="page phone: host is down" page_took=5.256s
+2026/12/25 14:16:30 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:16:35 INFO link up page_took=2.407s
+2026/12/25 14:16:35 INFO kernel: connected is_phone=true
+2026/12/25 14:16:35 INFO reading echo=true rtt=17ms link_age=0s rssi=-35 tx_power=10 score=45
+2026/12/25 14:16:37 INFO reading echo=true rtt=212ms link_age=2s rssi=-40 tx_power=10 score=50
+2026/12/25 14:16:39 INFO reading echo=true rtt=288ms link_age=4s rssi=-40 tx_power=10 score=50
+2026/12/25 14:16:41 INFO reading echo=true rtt=244ms link_age=6s rssi=-40 tx_power=10 score=50
+2026/12/25 14:16:43 INFO reading echo=true rtt=217ms link_age=8s rssi=-39 tx_power=10 score=49
+2026/12/25 14:16:45 INFO reading echo=true rtt=257ms link_age=10s rssi=-43 tx_power=10 score=53
+2026/12/25 14:16:47 INFO reading echo=true rtt=238ms link_age=12s rssi=-43 tx_power=10 score=53
+2026/12/25 14:16:49 INFO reading echo=true rtt=307ms link_age=14s rssi=-38 tx_power=10 score=48
+2026/12/25 14:16:51 INFO reading echo=true rtt=260ms link_age=16s rssi=-42 tx_power=10 score=52
+2026/12/25 14:16:53 INFO reading echo=true rtt=382ms link_age=18s rssi=-42 tx_power=10 score=52
+2026/12/25 14:16:55 INFO reading echo=true rtt=248ms link_age=20s rssi=-42 tx_power=10 score=52
+2026/12/25 14:16:57 INFO reading echo=true rtt=243ms link_age=22s rssi=-42 tx_power=10 score=52
+2026/12/25 14:16:59 INFO reading echo=true rtt=322ms link_age=24s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:01 INFO reading echo=true rtt=246ms link_age=26s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:03 INFO reading echo=true rtt=234ms link_age=28s rssi=-41 tx_power=10 score=51
+2026/12/25 14:17:05 INFO reading echo=true rtt=233ms link_age=30s rssi=-41 tx_power=10 score=51
+2026/12/25 14:17:07 INFO reading echo=true rtt=249ms link_age=32s rssi=-41 tx_power=10 score=51
+2026/12/25 14:17:09 INFO reading echo=true rtt=247ms link_age=34s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:11 INFO reading echo=true rtt=270ms link_age=36s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:13 INFO reading echo=true rtt=226ms link_age=38s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:15 INFO reading echo=true rtt=262ms link_age=40s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:17 INFO reading echo=true rtt=31ms link_age=42s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:19 INFO reading echo=true rtt=247ms link_age=44s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:21 INFO reading echo=true rtt=293ms link_age=46s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:23 INFO reading echo=true rtt=244ms link_age=48s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:25 INFO reading echo=true rtt=153ms link_age=50s rssi=-40 tx_power=10 score=50
+2026/12/25 14:17:27 INFO reading echo=true rtt=260ms link_age=52s rssi=-40 tx_power=10 score=50
+2026/12/25 14:17:29 INFO reading echo=true rtt=248ms link_age=54s rssi=-40 tx_power=10 score=50
+2026/12/25 14:17:31 INFO reading echo=true rtt=254ms link_age=56s rssi=-40 tx_power=10 score=50
+2026/12/25 14:17:33 INFO reading echo=true rtt=224ms link_age=58s rssi=-40 tx_power=10 score=50
+2026/12/25 14:17:35 INFO link lost socket_error="connection reset by peer" link_age=1m0s
+2026/12/25 14:17:35 INFO kernel: disconnected is_phone=true reason="closed by the phone"
+2026/12/25 14:17:42 INFO link up page_took=4.432s
+2026/12/25 14:17:42 INFO kernel: connected is_phone=true
+2026/12/25 14:17:42 INFO reading echo=true rtt=113ms link_age=0s rssi=-31 tx_power=10 score=41
+2026/12/25 14:17:44 INFO reading echo=true rtt=247ms link_age=2s rssi=-31 tx_power=10 score=41
+2026/12/25 14:17:46 INFO reading echo=true rtt=236ms link_age=4s rssi=-36 tx_power=10 score=46
+2026/12/25 14:17:48 INFO reading echo=true rtt=35ms link_age=6s rssi=-36 tx_power=10 score=46
+2026/12/25 14:17:50 INFO reading echo=true rtt=241ms link_age=8s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:52 INFO reading echo=true rtt=110ms link_age=10s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:54 INFO reading echo=true rtt=246ms link_age=12s rssi=-42 tx_power=10 score=52
+2026/12/25 14:17:56 INFO reading echo=true rtt=133ms link_age=14s rssi=-34 tx_power=10 score=44
+2026/12/25 14:17:58 INFO reading echo=true rtt=42ms link_age=16s rssi=-34 tx_power=10 score=44
+2026/12/25 14:18:00 INFO reading echo=true rtt=33ms link_age=18s rssi=-31 tx_power=10 score=41
+2026/12/25 14:18:02 INFO reading echo=true rtt=47ms link_age=20s rssi=-31 tx_power=10 score=41
+2026/12/25 14:18:04 INFO reading echo=true rtt=49ms link_age=22s rssi=-42 tx_power=10 score=52
+2026/12/25 14:18:06 INFO reading echo=true rtt=144ms link_age=24s rssi=-33 tx_power=10 score=43
+2026/12/25 14:18:08 INFO reading echo=true rtt=43ms link_age=26s rssi=-33 tx_power=10 score=43
+2026/12/25 14:18:10 INFO reading echo=true rtt=17ms link_age=28s rssi=-17 tx_power=10 score=27
+2026/12/25 14:18:12 INFO reading echo=true rtt=40ms link_age=30s rssi=-17 tx_power=10 score=27
+2026/12/25 14:18:14 INFO reading echo=true rtt=48ms link_age=32s rssi=-20 tx_power=2 score=22
+2026/12/25 14:18:16 INFO reading echo=true rtt=27ms link_age=34s rssi=-19 tx_power=2 score=21
+2026/12/25 14:18:18 INFO reading echo=true rtt=40ms link_age=36s rssi=-19 tx_power=2 score=21
+2026/12/25 14:18:20 INFO reading echo=true rtt=142ms link_age=38s rssi=-3 tx_power=-2 score=1
+2026/12/25 14:18:22 INFO reading echo=true rtt=32ms link_age=40s rssi=-3 tx_power=-2 score=1
+2026/12/25 14:18:24 INFO reading echo=true rtt=27ms link_age=42s rssi=-1 tx_power=-2 score=-1
+2026/12/25 14:18:26 INFO reading echo=true rtt=60ms link_age=44s rssi=-1 tx_power=-2 score=-1
+2026/12/25 14:18:28 INFO reading echo=true rtt=43ms link_age=46s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:18:30 INFO reading echo=true rtt=45ms link_age=48s rssi=-2 tx_power=-6 score=-4
+2026/12/25 14:18:32 INFO reading echo=true rtt=38ms link_age=50s rssi=-2 tx_power=-6 score=-4
+2026/12/25 14:18:34 INFO reading echo=true rtt=34ms link_age=52s rssi=-2 tx_power=-6 score=-4
+2026/12/25 14:18:36 INFO reading echo=true rtt=23ms link_age=54s rssi=-2 tx_power=-6 score=-4
+2026/12/25 14:18:38 INFO reading echo=true rtt=49ms link_age=56s rssi=-6 tx_power=-6 score=0
+2026/12/25 14:18:40 INFO reading echo=true rtt=28ms link_age=58s rssi=-6 tx_power=-6 score=0
+2026/12/25 14:18:42 INFO link lost socket_error="send echo: connection reset by peer" link_age=1m0s
+2026/12/25 14:18:42 INFO kernel: disconnected is_phone=true reason="closed by the phone"
+2026/12/25 14:18:45 INFO link up page_took=896ms
+2026/12/25 14:18:45 INFO kernel: connected is_phone=true
+2026/12/25 14:18:45 INFO reading echo=true rtt=10ms link_age=0s rssi=-4 tx_power=6 score=10
+2026/12/25 14:18:47 INFO reading echo=true rtt=49ms link_age=2s rssi=-4 tx_power=6 score=10
+2026/12/25 14:18:49 INFO reading echo=true rtt=51ms link_age=4s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:18:51 INFO reading echo=true rtt=43ms link_age=6s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:18:53 INFO reading echo=true rtt=25ms link_age=8s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:18:55 INFO reading echo=true rtt=40ms link_age=10s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:18:57 INFO reading echo=true rtt=49ms link_age=12s rssi=-5 tx_power=-2 score=3
+2026/12/25 14:18:59 INFO reading echo=true rtt=47ms link_age=14s rssi=-3 tx_power=-2 score=1
+2026/12/25 14:19:01 INFO reading echo=true rtt=43ms link_age=16s rssi=-4 tx_power=-2 score=2
+2026/12/25 14:19:03 INFO reading echo=true rtt=37ms link_age=18s rssi=-5 tx_power=-2 score=3
+2026/12/25 14:19:05 INFO reading echo=true rtt=36ms link_age=20s rssi=-5 tx_power=-2 score=3
+2026/12/25 14:19:07 INFO reading echo=true rtt=27ms link_age=22s rssi=-4 tx_power=-2 score=2
+2026/12/25 14:19:09 INFO reading echo=true rtt=42ms link_age=24s rssi=-5 tx_power=-2 score=3
+2026/12/25 14:19:11 INFO reading echo=true rtt=35ms link_age=26s rssi=-5 tx_power=-2 score=3
+2026/12/25 14:19:13 INFO reading echo=true rtt=37ms link_age=28s rssi=-5 tx_power=-2 score=3
+2026/12/25 14:19:15 INFO reading echo=true rtt=49ms link_age=30s rssi=-3 tx_power=-2 score=1
+2026/12/25 14:19:17 INFO reading echo=true rtt=48ms link_age=32s rssi=-5 tx_power=-2 score=3
+2026/12/25 14:19:19 INFO reading echo=true rtt=30ms link_age=34s rssi=-4 tx_power=-2 score=2
+2026/12/25 14:19:21 INFO reading echo=true rtt=33ms link_age=36s rssi=-4 tx_power=-2 score=2
+2026/12/25 14:19:23 INFO reading echo=true rtt=32ms link_age=38s rssi=-4 tx_power=-2 score=2
+2026/12/25 14:19:25 INFO reading echo=true rtt=38ms link_age=40s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:19:27 INFO reading echo=true rtt=36ms link_age=42s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:19:29 INFO reading echo=true rtt=45ms link_age=44s rssi=-3 tx_power=-2 score=1
+2026/12/25 14:19:31 INFO reading echo=true rtt=34ms link_age=46s rssi=-3 tx_power=-2 score=1
+2026/12/25 14:19:33 INFO reading echo=true rtt=26ms link_age=48s rssi=-6 tx_power=-2 score=4
+2026/12/25 14:19:35 INFO reading echo=true rtt=50ms link_age=50s rssi=-7 tx_power=-2 score=5
+2026/12/25 14:19:37 INFO reading echo=true rtt=42ms link_age=52s rssi=-7 tx_power=-2 score=5
+2026/12/25 14:19:39 INFO reading echo=true rtt=37ms link_age=54s rssi=-7 tx_power=-2 score=5
+2026/12/25 14:19:41 INFO reading echo=true rtt=33ms link_age=56s rssi=-8 tx_power=-2 score=6
+2026/12/25 14:19:43 INFO reading echo=true rtt=52ms link_age=58s rssi=-8 tx_power=-2 score=6
+2026/12/25 14:19:45 INFO link lost socket_error="connection reset by peer" link_age=1m0s
+2026/12/25 14:19:45 INFO kernel: disconnected is_phone=true reason="closed by the phone"
+2026/12/25 14:19:49 INFO link up page_took=922ms
+2026/12/25 14:19:49 INFO kernel: connected is_phone=true
+2026/12/25 14:19:49 INFO reading echo=true rtt=10ms link_age=0s rssi=-6 tx_power=6 score=12
+2026/12/25 14:19:51 INFO reading echo=true rtt=26ms link_age=2s rssi=-7 tx_power=2 score=9
+2026/12/25 14:19:53 INFO reading echo=true rtt=48ms link_age=4s rssi=-4 tx_power=2 score=6
+2026/12/25 14:19:55 INFO reading echo=true rtt=40ms link_age=6s rssi=-4 tx_power=2 score=6
+2026/12/25 14:19:57 INFO reading echo=true rtt=40ms link_age=8s rssi=-5 tx_power=2 score=7
+2026/12/25 14:19:59 INFO reading echo=true rtt=33ms link_age=10s rssi=-5 tx_power=2 score=7
+2026/12/25 14:20:01 INFO reading echo=true rtt=46ms link_age=12s rssi=-7 tx_power=2 score=9
+2026/12/25 14:20:03 INFO reading echo=true rtt=218ms link_age=14s rssi=-8 tx_power=2 score=10
+2026/12/25 14:20:05 INFO reading echo=true rtt=34ms link_age=16s rssi=-9 tx_power=2 score=11
+2026/12/25 14:20:07 INFO reading echo=true rtt=57ms link_age=18s rssi=-4 tx_power=-2 score=2
+2026/12/25 14:20:09 INFO reading echo=true rtt=242ms link_age=20s rssi=-4 tx_power=-2 score=2
+2026/12/25 14:20:11 INFO reading echo=true rtt=245ms link_age=22s rssi=-3 tx_power=-2 score=1
+2026/12/25 14:20:13 INFO reading echo=true rtt=240ms link_age=24s rssi=-4 tx_power=-2 score=2
+2026/12/25 14:20:15 INFO reading echo=true rtt=253ms link_age=26s rssi=-4 tx_power=-2 score=2
+2026/12/25 14:20:17 INFO reading echo=true rtt=115ms link_age=28s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:20:19 INFO reading echo=true rtt=49ms link_age=30s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:20:21 INFO reading echo=true rtt=31ms link_age=32s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:20:23 INFO reading echo=true rtt=40ms link_age=34s rssi=-6 tx_power=-6 score=0
+2026/12/25 14:20:25 INFO reading echo=true rtt=38ms link_age=36s rssi=-6 tx_power=-6 score=0
+2026/12/25 14:20:27 INFO reading echo=true rtt=39ms link_age=38s rssi=-6 tx_power=-6 score=0
+2026/12/25 14:20:29 INFO link lost socket_error="connection reset by peer" link_age=40s
+2026/12/25 14:20:29 INFO kernel: disconnected is_phone=true reason="closed by the phone"
+2026/12/25 14:20:37 INFO link down page_error="page phone: host is down" page_took=5.28s
+2026/12/25 14:20:37 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:20:44 INFO link down page_error="page phone: host is down" page_took=5.252s
+2026/12/25 14:20:44 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:20:52 INFO link down page_error="page phone: host is down" page_took=5.257s
+2026/12/25 14:20:52 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:21:00 INFO link down page_error="page phone: host is down" page_took=5.249s
+2026/12/25 14:21:00 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:21:08 INFO link down page_error="page phone: host is down" page_took=5.253s
+2026/12/25 14:21:08 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:21:15 INFO link down page_error="page phone: host is down" page_took=5.242s
+2026/12/25 14:21:15 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:21:23 INFO link down page_error="page phone: host is down" page_took=5.257s
+2026/12/25 14:21:23 INFO kernel: connect failed is_phone=true status="connect failed"
+2026/12/25 14:21:26 INFO link up page_took=589ms
+2026/12/25 14:21:26 INFO kernel: connected is_phone=true
+2026/12/25 14:21:26 INFO reading echo=true rtt=10ms link_age=0s rssi=-2 tx_power=6 score=8
+2026/12/25 14:21:28 INFO reading echo=true rtt=49ms link_age=2s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:21:30 INFO reading echo=true rtt=49ms link_age=4s rssi=-2 tx_power=-2 score=0
+2026/12/25 14:21:32 INFO reading echo=true rtt=43ms link_age=6s rssi=-3 tx_power=-2 score=1
+2026/12/25 14:21:34 INFO reading echo=true rtt=28ms link_age=8s rssi=-3 tx_power=-2 score=1
+2026/12/25 14:21:36 INFO reading echo=true rtt=33ms link_age=10s rssi=0 tx_power=-2 score=-2
+2026/12/25 14:21:38 INFO reading echo=true rtt=33ms link_age=12s rssi=-1 tx_power=-6 score=-5
+2026/12/25 14:21:40 INFO reading echo=true rtt=55ms link_age=14s rssi=-1 tx_power=-6 score=-5
+2026/12/25 14:21:42 INFO reading echo=true rtt=29ms link_age=16s rssi=-1 tx_power=-6 score=-5
+2026/12/25 14:21:44 INFO reading echo=true rtt=51ms link_age=18s rssi=-1 tx_power=-6 score=-5
+2026/12/25 14:21:46 INFO reading echo=true rtt=27ms link_age=20s rssi=-2 tx_power=-6 score=-4
+2026/12/25 14:21:48 INFO reading echo=true rtt=39ms link_age=22s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:21:50 INFO reading echo=true rtt=33ms link_age=24s rssi=0 tx_power=-6 score=-6
+2026/12/25 14:21:52 INFO reading echo=true rtt=25ms link_age=26s rssi=-1 tx_power=-6 score=-5
+2026/12/25 14:21:54 INFO reading echo=true rtt=44ms link_age=28s rssi=-1 tx_power=-6 score=-5
+2026/12/25 14:21:56 INFO reading echo=true rtt=53ms link_age=30s rssi=-2 tx_power=-6 score=-4
+2026/12/25 14:21:58 INFO reading echo=true rtt=25ms link_age=32s rssi=-2 tx_power=-6 score=-4
